@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 About | 金义翔</title>
+    <style>
+        /* 核心美学体系延续 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", Arial, sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            line-height: 1.75;
+            padding: 80px 50px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* 顶部导航延续 index 的统一视觉 */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 140px;
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 700;
+            color: #000000;
+            letter-spacing: 0.15em;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 50px;
+        }
+
+        .nav-links a {
+            color: #888888;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: #111111;
+        }
+
+        /* 关于我 - 核心双列交错布局 */
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr; /* 左轻右重，留出优雅的视觉呼吸比例 */
+            column-gap: 120px;
+            align-items: flex-start;
+            margin-bottom: 160px;
+        }
+
+        /* 左侧：个人肖像或工作室极简意向图 */
+        .profile-image-wrapper {
+            width: 100%;
+            aspect-ratio: 3 / 5; /* 经典的竖向肖像比例 */
+            background-color: #fcfcfc;
+            border: 1px solid #f4f4f4;
+            overflow: hidden;
+        }
+
+        .profile-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(0); /* 纯黑白处理，完美契合极简主义 */
+            opacity: 0.9;
+            transition: opacity 0.5s ease;
+        }
+
+        .profile-image-wrapper:hover img {
+            opacity: 1;
+        }
+
+        /* 右侧：叙事性文本与经历列表 */
+        .about-content h2 {
+            font-size: 22px;
+            font-weight: 400;
+            letter-spacing: 0.08em;
+            margin-bottom: 30px;
+            color: #000000;
+        }
+
+        .biography {
+            font-size: 13px;
+            color: #555555;
+            text-align: justify;
+            margin-bottom: 60px;
+            max-width: 550px;
+        }
+
+        /* 履历部分：消除多余的表格线，纯靠间距对齐（JDC标准排版） */
+        .cv-section {
+            margin-top: 50px;
+        }
+
+        .cv-section-title {
+            font-size: 12px;
+            color: #999999;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 8px;
+            max-width: 550px;
+        }
+
+        .cv-item {
+            display: flex;
+            margin-bottom: 16px;
+            font-size: 13px;
+            max-width: 550px;
+        }
+
+        .cv-date {
+            width: 100px; /* 固定年份宽度，形成严谨的对齐线 */
+            color: #888888;
+            font-size: 12px;
+            letter-spacing: 0.05em;
+        }
+
+        .cv-info {
+            flex: 1;
+            color: #111111;
+        }
+
+        .cv-info span {
+            display: block;
+            font-size: 11px;
+            color: #999999;
+            margin-top: 2px;
+        }
+
+        /* 页脚 */
+        footer {
+            border-top: 1px solid #eeeeee;
+            padding-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #999999;
+            letter-spacing: 0.08em;
+        }
+
+        /* 移动端适配 */
+        @media (max-width: 900px) {
+            .about-container { grid-template-columns: 1fr; row-gap: 60px; }
+            header { margin-bottom: 80px; }
+            body { padding: 50px 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航：与主页完全呼应 -->
+    <header>
+        <a href="index.html" class="brand">JIN YIXIANG / 金义翔</a>
+        <nav class="nav-links">
+            <a href="index.html">作品 Index</a>
+            <a href="ME.html" class="active">关于 About</a>
+        </nav>
+    </header>
+
+    <!-- 核心关于我区块 -->
+    <main class="about-container">
+        
+        <!-- 左列：照片区域 -->
+        <div class="profile-image-wrapper">
+            <!-- 建议放一张干净、高对比度的个人工作照或代表性建筑/景观细部意向图 -->
+            <img src="ME/2a699c5d82b5bd253ddaab9f913bb2b.jpg" alt="金义翔 / JIN YIXIANG">
+        </div>
+
+        <!-- 右列：设计哲学与履历区域 -->
+        <div class="about-content">
+            <h2>金义翔 / JIN YIXIANG</h2>
+            
+            <p class="biography">
+                景观设计师。专注于景观规划、示范区设计、现代软装陈设以及室内公共架空层空间的整体营造。
+                <br><br>
+                希望成为善于沟通的有价值的设计师
+
+我认为设计就是沟通交流的结果，并且一直也在培养我的能力，使我能够以灵活的思维来提出设计需求、主题和设计结果。
+            </p>
+
+            <!-- 经历分类一：教育 / 荣誉 -->
+            <div class="cv-section">
+                <div class="cv-section-title">专业实践与经历 / Background</div>
+                
+                <div class="cv-item">
+                    <div class="cv-date">2023 — 2026</div>
+                    <div class="cv-info">
+                        日清景观·地产核心项目深度参与 <span>深圳招商、杭州华发、广州保利等一线项目景观方案与概念设计</span>
+                    </div>
+                </div>
+
+                <div class="cv-item">
+                    <div class="cv-date">2022 — 2023</div>
+                    <div class="cv-info">
+                        墨客景观·景观软装与陈设艺术研究 <span>仁恒系列等高端住区空间软装系统化营造</span>
+                    </div>
+                </div>
+
+                <div class="cv-item">
+                    <div class="cv-date">2020 — 2022</div>
+                    <div class="cv-info">
+                        墨刻景观·商业包装城市更新与室内架空层一体化探索 <span>万科等社区全龄活力核心场域重构</span>
+                    </div>
+                </div>
+                <div class="cv-item">
+                    <div class="cv-date">2015 — 2019</div>
+                    <div class="cv-info">
+                        河北衡水学院美术学院 <span>环境与艺术设计/学士学位</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 经历分类二：联系方式 -->
+            <div class="cv-section">
+                <div class="cv-section-title">联系与合作 / Contact</div>
+                <div class="cv-item">
+                    <div class="cv-date">Email</div>
+                    <div class="cv-info">760635064@.com</div>
+                </div>
+                <div class="cv-item">
+                    <div class="cv-date">手机号</div>
+                    <div class="cv-info">15833281255</div>
+                </div>
+                <div class="cv-item">
+                    <div class="cv-date">Location</div>
+                    <div class="cv-info">中国 / 上海 · 杭州</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div>© 2026 JIN YIXIANG. All Rights Reserved.</div>
+        <div>Minimalism Architecture & Landscape</div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>景观设计 | 广州保利·洗村TOD项目景观概念设计</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", Arial, sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            line-height: 1.7;
+        }
+
+        /* 详情页顶部轻量导航 */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 60px 50px;
+            position: fixed; /* 固定在顶部，下滑时依然在，方便随时返回 */
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.9); /* 微微透明度，露出后面滑过的图片 */
+            backdrop-filter: blur(5px);
+        }
+
+        .brand {
+            font-size: 16px;
+            font-weight: 700;
+            color: #000000;
+            letter-spacing: 0.15em;
+            text-decoration: none;
+        }
+
+        .back-link {
+            font-size: 13px;
+            color: #888888;
+            text-decoration: none;
+            letter-spacing: 0.08em;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #111111;
+        }
+
+        /* 项目文字陈述区（模仿日本设计中心：窄版、克制） */
+        .project-header-info {
+            padding: 200px 50px 80px 50px; /* 留出顶部固定导航的空间 */
+            max-width: 800px;
+        }
+
+        .project-title {
+            font-size: 26px;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+
+        .project-meta {
+            font-size: 12px;
+            color: #999999;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+
+        .project-description {
+            font-size: 14px;
+            color: #444444;
+            text-align: justify;
+            max-width: 600px;
+        }
+
+        /* 沉浸式大图流动区（世博会 BLUE OCEAN DOME 核心风格） */
+        .project-gallery {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px; /* 图片与图片之间极窄的缝隙，或者改为0彻底无缝 */
+            padding: 0 50px; /* 如果想全屏无边框，可以把这行改为 padding: 0; */
+            margin-bottom: 120px;
+        }
+
+        .gallery-item {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block; /* 消除图片底部默认间隙 */
+            object-fit: cover;
+        }
+
+        /* 详情页底部引导 */
+        .project-footer {
+            padding: 60px 50px;
+            border-top: 1px solid #eeeeee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .next-project {
+            font-size: 14px;
+            color: #111111;
+            text-decoration: none;
+            letter-spacing: 0.05em;
+            border-bottom: 1px solid #111111;
+            padding-bottom: 4px;
+        }
+
+        .copyright {
+            font-size: 11px;
+            color: #999999;
+            letter-spacing: 0.08em;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 30px 24px; }
+            .project-header-info { padding: 140px 24px 50px 24px; }
+            .project-title { font-size: 20px; }
+            .project-gallery { padding: 0 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部固定导航 -->
+    <header>
+        <a href="index.html" class="brand">JIN YIXIANG / 金义翔</a>
+        <a href="index.html" class="back-link">← 返回 Index</a>
+    </header>
+
+    <!-- 项目基本文本介绍 -->
+    <div class="project-header-info">
+        <h1 class="project-title">广州保利·洗村TOD项目景观概念设计</h1>
+        <div class="project-meta">景观设计 / LANDSCAPE DESIGN — 2026</div>
+        <p class="project-description">
+        </p>
+    </div>
+
+    <!-- 纵向沉浸式大图流（画册级展示） -->
+    <div class="project-gallery">
+        <!-- 巨幕图 1 -->
+        <div class="gallery-item">
+            <img src="BL/8da34558-f2b3-49d6-b50e-8ba142695944.png" alt="实景/效果图 01">
+        </div>
+        <!-- 巨幕图 2 -->
+        <div class="gallery-item">
+            <img src="BL/ec17130d-945f-4904-90ba-ddf2969ea687.png" alt="实景/效果图 02">
+        </div>
+        <!-- 巨幕图 3 -->
+        <div class="gallery-item">
+            <img src="BL/670efc59-b218-4d07-93bc-2f3f76ca7770.png" alt="细节图 03">
+        </div>
+                <!-- 巨幕图 4 -->
+        <div class="gallery-item">
+            <img src="BL/微信图片_20260304181141_3_705.png" alt="细节图 03">
+        </div>
+    </div>
+
+    <!-- 底部导航区 -->
+    <div class="project-footer">
+        <span class="copyright">© 2026 JIN YIXIANG</span>
+        <a href="xuhui.html" class="next-project">下一个项目 Next Project →</a>
+    </div>
+
+</body>
+</html>

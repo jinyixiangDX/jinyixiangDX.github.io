@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>金义翔 | 个人作品集 Portfolio</title>
+    <style>
+        /* 1. 先让首屏文字默认透明，并微微下移 20 像素 */
+.intro-section {
+    opacity: 0;
+    transform: translateY(20px);
+    /* 定义动画过渡时间和曲线（缓动效果） */
+    animation: jdcFadeIn 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+    animation-delay: 0.2s; /* 稍微延迟一点点展现，更有仪式感 */
+}
+
+/* 2. 定义动画的具体变化：透明度变1，回到原位 */
+@keyframes jdcFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            line-height: 1.7;
+            padding: 80px 50px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 140px;
+        }
+
+        /* 名字加粗加黑，增强存在感 */
+        .brand {
+            font-size: 20px;
+            font-weight: 600;
+            color: #000000;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 50px;
+        }
+
+        .nav-links a {
+            color: #888888;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: #111111;
+        }
+
+        .intro-section {
+            margin-bottom: 160px;
+            max-width: 650px;
+        }
+
+        .intro-section h1 {
+            font-size: 22px;
+            font-weight: 400;
+            letter-spacing: 0.08em;
+            margin-bottom: 24px;
+            color: #111111;
+        }
+
+        .intro-section p {
+            font-size: 13px;
+            color: #666666;
+            text-align: justify;
+            letter-spacing: 0.04em;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            column-gap: 80px;
+            row-gap: 120px;
+        }
+
+        /* 去掉超链接默认下划线，保持干净 */
+        .portfolio-item {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .portfolio-item:nth-child(even) {
+            margin-top: 60px;
+        }
+
+        .image-container {
+            background-color: #fcfcfc;
+            border: 1px solid #f4f4f4;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            margin-bottom: 22px;
+            cursor: pointer;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(15%);
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), filter 1.2s ease;
+        }
+
+        .portfolio-item:hover .image-container img {
+            transform: scale(1.02);
+            filter: grayscale(0%);
+        }
+
+        .item-info {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .item-title {
+            font-size: 14px;
+            font-weight: 400;
+            letter-spacing: 0.04em;
+            color: #111111;
+            transition: color 0.3s ease;
+        }
+
+        /* 鼠标悬停时标题微微变深 */
+        .portfolio-item:hover .item-title {
+            color: #000000;
+        }
+
+        .item-category {
+            font-size: 12px;
+            color: #999999;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        footer {
+            margin-top: 200px;
+            border-top: 1px solid #eeeeee;
+            padding-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #999999;
+            letter-spacing: 0.08em;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 50px 24px; }
+            header { margin-bottom: 80px; }
+            .intro-section { margin-bottom: 100px; }
+            .portfolio-grid { grid-template-columns: 1fr; row-gap: 70px; }
+            .portfolio-item:nth-child(even) { margin-top: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="brand">JIN YIXIANG / 金义翔</a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">作品 Index</a>
+            <a href="ME.html">关于 About</a>
+        </nav>
+    </header>
+
+    <section class="intro-section">
+        <h1>设计，是重构人与自然、空间的本源关系。</h1>
+        <p>专注于景观规划、示范区设计与室内架空层空间的整体艺术营造。通过克制、洗练的设计语言，在城市现代性与场域自然感之间寻找微妙的平衡，让每一个空间转化为承载生活诗意的容器。</p>
+    </section>
+
+    <main class="portfolio-grid">
+        
+        <!-- 作品 1 (链接到 project-detail.html) -->
+        <a href="project-YU2.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/YU2.png" alt="深圳招商·渔二村项目望海玥大区">
+            </div>
+            <div class="item-info">
+                <span class="item-title">深圳招商 · 渔二村项目望海玥大区景观方案设计</span>
+                <span class="item-category">景观设计 / Landscape Design</span>
+            </div>
+        </a>
+
+        <!-- 作品 2 -->
+        <a href="project-hangzhouhuafa.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/SANTANG.jpg" alt="杭州华发三塘项目示范区">
+            </div>
+            <div class="item-info">
+                <span class="item-title">杭州华发三塘项目示范区景观设计</span>
+                <span class="item-category">景观设计 / Landscape Design</span>
+            </div>
+        </a>
+
+        <!-- 作品 3 -->
+        <a href="BAOLI-1.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/XICUN.jpg" alt="广州保利·洗村TOD项目">
+            </div>
+            <div class="item-info">
+                <span class="item-title">广州保利 · 冼村TOD项目景观概念设计</span>
+                <span class="item-category">景观设计 / Landscape Design</span>
+            </div>
+        </a>
+
+        <!-- 作品 4 -->
+        <a href="xuhui.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/S031201.png" alt="徐汇区S031201单元">
+            </div>
+            <div class="item-info">
+                <span class="item-title">徐汇区 S031201 单元 xh290-10 地块景观设计</span>
+                <span class="item-category">景观设计 / Landscape Design</span>
+            </div>
+        </a>
+
+        <!-- 作品 5 -->
+        <a href="WENZHOU.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/WENZHOUBAOLI.png" alt="温州保利临时展示区">
+            </div>
+            <div class="item-info">
+                <span class="item-title">温州保利临时展示区景观设计</span>
+                <span class="item-category">景观设计 / Landscape Design</span>
+            </div>
+        </a>
+
+        <!-- 作品 6 -->
+        <a href="SHENZHEN.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/TAIZIWAN.jpg" alt="深圳招商太子湾公寓项目">
+            </div>
+            <div class="item-info">
+                <span class="item-title">深圳招商太子湾公寓项目</span>
+                <span class="item-category">景观设计 / Landscape Design</span>
+            </div>
+        </a>
+
+        <!-- 作品 7 -->
+        <a href="RENHENHAISHANGYUAN.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/HAISHANGYUAN.jpg" alt="仁恒·蒋家浜景观软装">
+            </div>
+            <div class="item-info">
+                <span class="item-title">仁恒 · 蒋家浜景观软装</span>
+                <span class="item-category">景观软装 / Landscape Decoration</span>
+            </div>
+        </a>
+
+        <!-- 作品 8 -->
+        <a href="JIANGYIN.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/WUZHOU.jpg" alt="仁恒·江阴景观软装">
+            </div>
+            <div class="item-info">
+                <span class="item-title">仁恒 · 江阴景观软装</span>
+                <span class="item-category">景观软装 / Landscape Decoration</span>
+            </div>
+        </a>
+
+        <!-- 作品 9 -->
+        <a href="CHAOQIZHONGJIANG'.html" class="portfolio-item">
+            <div class="image-container">
+                <img src="images/WANKECHAOQIZHONGJIANG.jpg" alt="万科·芜湖潮起中江架空层">
+            </div>
+            <div class="item-info">
+                <span class="item-title">万科 · 芜湖潮起中江架空层</span>
+                <span class="item-category">室内设计 / Interior Design</span>
+            </div>
+        </a>
+
+    </main>
+
+    <footer>
+        <div>© 2026 JIN YIXIANG. All Rights Reserved.</div>
+        <div>contact@jinyixiang.com</div>
+    </footer>
+
+</body>
+<script>
+    // 1. 创建观察器
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                // 当项目【进入视野】时：赋予激活样式（淡入、升起）
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+            } else {
+                // 【核心修改】当项目【离开视野】时：悄悄重置回初始状态（透明、下沉）
+                // 这样无论你向上翻还是向下翻，只要再次看到它，它就会重新播放动画！
+                entry.target.style.opacity = "0";
+                entry.target.style.transform = "translateY(40px)";
+            }
+        });
+    }, { 
+        threshold: 0.05, // 只要露出 5% 的头就触发
+        rootMargin: "0px 0px -50px 0px" // 稍微提前或延后触发，让整体视觉节奏更自然
+    });
+
+    // 2. 初始化并绑定所有作品项目
+    document.querySelectorAll('.portfolio-item').forEach(item => {
+        item.style.opacity = "0";
+        item.style.transform = "translateY(40px)";
+        // 使用 1.2 秒的缓动曲线，让翻阅时的动效像翻阅纸质画册一样丝滑
+        item.style.transition = "all 1.2s cubic-bezier(0.25, 1, 0.5, 1)";
+        
+        observer.observe(item);
+    });
+</script>
+</script>
+</html>
